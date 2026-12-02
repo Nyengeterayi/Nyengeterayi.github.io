@@ -1,8 +1,6 @@
 # Nyengeterayi.github.io
 provides an interactive understanding of AI technology for high school students
 
-<script src="http://code.jquery.com/jquery-1.4.2.min.js"></script> <script> var x = document.getElementsByClassName("site-footer-credits"); setTimeout(() => { x[0].remove(); }, 10); </script>
-
 # My AI Learning Site
 
 ## AI Overview (What is it / How does it work)
